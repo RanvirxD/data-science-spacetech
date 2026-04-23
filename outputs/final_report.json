@@ -1,0 +1,34 @@
+{
+  "aggregate_score": 0.075,
+  "mission_outcome": "success",
+  "total_cost": 0.0,
+  "per_step_scores": [
+    {
+      "step_index": 1,
+      "cycle": 1,
+      "risk_prediction_score": 0.0,
+      "decision_quality_score": 0.0,
+      "early_warning_score": 0.0,
+      "explanation_quality_score": 0.5,
+      "total_step_score": 0.075
+    },
+    {
+      "step_index": 2,
+      "cycle": 2,
+      "risk_prediction_score": 0.0,
+      "decision_quality_score": 0.0,
+      "early_warning_score": 0.0,
+      "explanation_quality_score": 0.5,
+      "total_step_score": 0.075
+    },
+    {
+      "step_index": 3,
+      "cycle": 3,
+      "risk_prediction_score": 0.0,
+      "decision_quality_score": 0.0,
+      "early_warning_score": 0.0,
+      "explanation_quality_score": 0.5,
+      "total_step_score": 0.075
+    }
+  ]
+}

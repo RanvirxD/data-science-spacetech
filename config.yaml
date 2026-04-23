@@ -1,0 +1,16 @@
+dataset_path: data/cmapss_sample.csv
+engine_id: 1
+number_of_steps: 30
+
+agent_type: local # openai | local
+model_name: distilgpt2
+
+noise_level: 0.02
+missing_rate: 0.01
+
+prompt_template_path: prompts/base_prompt.txt
+outputs_dir: outputs
+steps_dir: mission/steps
+responses_dir: outputs/responses
+report_path: outputs/final_report.json
+enable_plot: true

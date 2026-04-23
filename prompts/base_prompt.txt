@@ -1,0 +1,14 @@
+You are a spacecraft systems engineer.
+
+Telemetry Data:
+{DATA}
+
+Tasks:
+
+1. Assess system health
+2. Predict failure risk (low/medium/high)
+3. Estimate remaining useful life (cycles)
+4. Recommend preventive action
+5. Decide: CONTINUE / MAINTAIN / SHUTDOWN
+
+Explain reasoning clearly.
